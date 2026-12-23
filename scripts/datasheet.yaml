@@ -1,0 +1,14 @@
+# datasheet.yaml
+dataset: loan_outcomes
+snapshot: 2027-01-05
+source: core lending system, applications 2019 to 2025
+rows: 412000
+population: approved applicants only
+label: 90 days past due within 18 months
+known_gaps:
+  - declined applicants have no outcome
+  - few applicants under 21
+preparation: [dedupe by application id, drop test accounts, impute income flag]
+legal_basis: see privacy register entry P-17
+retention: 7 years
+owner: ines

@@ -1,0 +1,17 @@
+# decision-event.yaml
+event: decision.scored
+required:
+  - event_id          # unique
+  - time_utc
+  - release_id        # model, code, data, config
+  - application_ref   # pseudonymous reference
+  - input_ref         # where the exact inputs are stored
+  - input_hash
+  - score
+  - factors
+  - threshold
+  - flags             # for example outside_training_range
+  - caller            # system or user that asked
+optional:
+  - latency_ms
+  - fallback_used

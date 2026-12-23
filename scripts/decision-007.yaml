@@ -1,0 +1,9 @@
+# decision-007.yaml
+id: D-007
+date: 2027-02-10
+decision: route thin-file applicants to human review
+options: [score as normal, separate model, human review]
+reason: too few outcomes to validate a separate model; score error high for this group
+evidence: [eval/thin_file.json]
+revisit_when: more than 5000 thin-file outcomes are available
+decided_by: [ines, jonas]

@@ -1,0 +1,7 @@
+# oversight.yaml
+overseer: loan officer with lending authority
+sees: [score, factors, flags, input documents, known limits]
+may: [override with reason, request documents, escalate, stop scoring for a case type]
+time_per_referral_minutes: 12
+training: [initial 4h, refresher yearly]
+measures: [override rate, time on case, outcomes of overrides]

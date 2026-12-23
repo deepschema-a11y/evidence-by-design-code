@@ -1,0 +1,7 @@
+# monitoring-plan.yaml
+- {signal: input drift, source: decision events, every: day, alert: "psi > 0.2", owner: ml}
+- {signal: override rate, source: override events, every: week, alert: "change > 50%", owner: ops}
+- {signal: early arrears, source: lending system, every: month, alert: "above band", owner: risk}
+- {signal: group approval gap, source: events + survey, every: quarter, alert: "gap > 0.10", owner: compliance}
+- {signal: complaints, source: case system, every: week, alert: "any mention of score", owner: ops}
+- {signal: rejected inputs, source: events, every: day, alert: "> 2%", owner: platform}

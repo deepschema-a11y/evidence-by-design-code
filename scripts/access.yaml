@@ -1,0 +1,4 @@
+# access.yaml
+events:     {read: [ml, ops, compliance], write: [service], delete: []}
+inputs:     {read: [case_reviewers], write: [service], delete: [retention_job]}
+artefacts:  {read: [ml, compliance, auditors], write: [pipeline], delete: []}

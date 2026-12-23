@@ -1,0 +1,6 @@
+# agent-permissions.yaml
+tools:
+  read_application: {approval: none}
+  request_document: {approval: none, rate_per_case: 2}
+  draft_decision:   {approval: officer}
+  send_decision:    {approval: never_automated}

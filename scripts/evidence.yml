@@ -1,0 +1,21 @@
+# evidence.yml
+name: evidence
+on:
+  push:
+    tags: ["rel-*"]
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: pip install -r requirements.txt
+      - run: python compliance/validate_all.py
+      - run: pytest tests --junitxml=out/tests.xml
+      - run: python compliance/evaluate.py --out out/eval.json
+      - run: python compliance/gate_release.py out/eval.json
+      - run: python docs/technical-file/build.py --out out/technical-file.pdf
+      - run: python compliance/manifest.py out > out/manifest.json
+      - run: ./compliance/upload.sh out "$GITHUB_REF_NAME"

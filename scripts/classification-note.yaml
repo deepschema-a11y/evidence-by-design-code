@@ -1,0 +1,8 @@
+# classification-note.yaml
+system: support-reply-drafter
+function: suggests reply text to support agents
+annex_iii_area: none
+article_50: agents see it is machine drafted; customers receive agent-approved text
+prohibited_check: none apply
+reviewed_by: jonas
+review_when: it is used to decide on refunds or service access

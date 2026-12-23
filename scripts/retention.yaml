@@ -1,0 +1,5 @@
+# retention.yaml
+decision_events:   {keep_days: 2555, reason: "lending records law", personal: pseudonymous}
+input_store:       {keep_days: 2555, reason: "reconstruct decisions", personal: full}
+debug_logs:        {keep_days: 30,   reason: "operations", personal: none}
+release_artefacts: {keep_days: 3650, reason: "Article 18", personal: none}

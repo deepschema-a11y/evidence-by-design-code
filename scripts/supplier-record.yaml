@@ -1,0 +1,9 @@
+# supplier-record.yaml
+supplier: model vendor
+model: assistant, pinned version
+use: draft explanation text only, not scoring
+documentation_received: 2027-02-20
+change_notice_days: 60
+data_sent: factors and score, no name or account number
+fallback: fixed template text
+last_tested_with_our_cases: 2027-03-02

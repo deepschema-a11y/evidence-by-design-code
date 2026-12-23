@@ -1,0 +1,11 @@
+# model-record.yaml
+model: affordability
+version: 14
+artefact_sha256: recorded at build
+trained_on: loan_outcomes snapshot 2027-01-05
+code: git tag rel-7c1a
+environment: image digest recorded at build
+parameters: {max_depth: 6, learning_rate: 0.05, rounds: 400}
+random_seed: 17
+evaluated_by: eval/rel-7c1a.json
+status: in service

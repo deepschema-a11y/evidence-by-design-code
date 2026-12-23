@@ -1,0 +1,12 @@
+# system-card.yaml
+name: tessera-affordability
+purpose: estimate repayment ability for consumer loan applications
+output: score 0 to 100 and three main factors
+used_by: loan officers
+effect_on_person: informs approval, decline and limit
+profiles_natural_persons: true
+human_decision: required for every decline
+markets: [NL, DE, FR]
+owner: ml-platform
+counsel_classification: high-risk, Annex III point 5(b)
+classification_date: 2027-01-11

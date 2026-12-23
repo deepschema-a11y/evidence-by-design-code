@@ -1,0 +1,12 @@
+# risk-register.yaml
+- id: R-004
+  harm: applicants with short credit history declined more often than their risk warrants
+  affected: young adults, recent arrivals
+  cause: features that proxy for length of residence
+  likelihood: possible
+  severity: high
+  measures: [remove postcode feature, route thin files to human review]
+  tests: [test_thin_file_parity, test_thin_file_routed]
+  residual: medium
+  owner: ines
+  reviewed: 2027-02-03

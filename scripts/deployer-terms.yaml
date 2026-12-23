@@ -1,0 +1,7 @@
+# deployer-terms.yaml
+logs_kept_by_provider: [decision events, release artefacts]
+logs_kept_by_deployer: [officer actions, final decisions]
+incident_notice_from_deployer_hours: 24
+change_notice_days: 30
+monitoring_data: monthly arrears by score band, no names
+modification_by_deployer: not permitted without written agreement

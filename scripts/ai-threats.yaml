@@ -1,0 +1,6 @@
+# ai-threats.yaml
+data_poisoning:     {control: "signed snapshots, access review", test: T-11}
+model_poisoning:    {control: "model hash verified at load", test: T-12}
+crafted_inputs:     {control: "range guards, document checks", test: T-13}
+model_extraction:   {control: "rate limits per caller", test: T-14}
+data_leak_by_query: {control: "no free text echo, access control", test: T-15}

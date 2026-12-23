@@ -1,0 +1,7 @@
+# release-15.yaml
+release: rel-15
+data_snapshot: recorded
+tests: {passed: 42, failed: 0}
+near_limit: [{test: T-03, value: 0.09, limit: 0.10, action: alert at 0.095}]
+change_class: within bounds
+approvers: [ines, jonas]

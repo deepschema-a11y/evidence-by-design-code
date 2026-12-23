@@ -1,0 +1,11 @@
+# test-plan.yaml
+release: candidate
+data: {holdout: 2027-01-05, untouched_since: 2027-01-06}
+tests:
+  - {id: T-01, what: ranking, metric: auc, minimum: 0.76}
+  - {id: T-02, what: thin files, metric: auc_thin, minimum: 0.65}
+  - {id: T-03, what: group gap, metric: gbd_gap, maximum: 0.10}
+  - {id: T-04, what: calibration, metric: max_band_error, maximum: 0.02}
+  - {id: T-05, what: robustness, metric: flip_rate, maximum: 0.03}
+committed: 2027-02-01
+approved_by: [ines, jonas]
